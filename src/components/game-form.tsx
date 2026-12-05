@@ -146,6 +146,9 @@ export function GameForm({
   const change = <K extends keyof GameInput>(key: K, value: GameInput[K]) =>
     setData((d) => {
       const next = { ...d, [key]: value }
+      if (key === 'discover' && value === true) {
+        next.experience = { ...d.experience, status: 'UNPLAYED' }
+      }
       if (key === 'platformId') {
         const platformId = value as string
         const alternatives = d.alternativePlatformIds ?? []

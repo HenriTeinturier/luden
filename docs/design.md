@@ -654,6 +654,8 @@ pr�c�dente conserv�e dans Git (`761bdca`).
 
 Consultation : sidebar synthétique puis fiche complète immersive, décrites ci-dessus.
 Édition : formulaires structurés ; priorité à la saisie plutôt qu'à l'immersion.
+Dans le formulaire de jeu, cocher « Dans mes envies » sélectionne « Pas encore joué »
+dans « Où en êtes-vous ? ». Le statut reste modifiable avant l’enregistrement.
 Galeries : `src/lib/presentation.ts` définit les formats indicatifs par plateforme ; les boîtes SNES PAL
 sont horizontales, Wii U verticales, sans crop. Les futures variantes/visuels personnalisés pourront
 s'appuyer sur cette séparation entre présentation et métadonnées.

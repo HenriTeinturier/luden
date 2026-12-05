@@ -1,5 +1,9 @@
 # État courant
 
+## Sélection du statut dans le formulaire d’envies — 2026-12-05
+
+- Cocher « Dans mes envies » sélectionne « Pas encore joué » dans « Où en êtes-vous ? ». Le statut reste modifiable dans le formulaire.
+
 ## Préparation au partage — 0.2.0 — 2026-10-31
 
 - README réécrit : installation depuis zéro, PostgreSQL Docker, utilisation, stockage, IGDB facultatif, sauvegarde/restauration et dépannage. Huit captures fournies pour la présentation sont dans `docs/screenshots/` ; aucune collection personnelle n’est ajoutée à l’installation.
